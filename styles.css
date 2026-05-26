@@ -621,6 +621,7 @@ header.scrolled .btn-nav:hover {
     display: flex;
     justify-content: center;
     gap: 1rem;
+    flex-wrap: wrap;
 }
 
 .social-pill {
@@ -1222,7 +1223,6 @@ footer {
         gap: 2rem;
     }
 
-    .service-options,
     .slide-down {
         grid-template-columns: 1fr;
     }
@@ -1456,6 +1456,59 @@ header.scrolled .mobile-menu-toggle {
 
     .hide-mobile {
         display: none !important;
+    }
+
+    /* Service Cards responsivas para tablets */
+    .service-options {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.8rem;
+    }
+
+    .card-content {
+        padding: 1.5rem 0.5rem;
+    }
+
+    .card-content .icon {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .card-content .title {
+        font-size: 1rem;
+    }
+
+    /* Mostrar nombres de proyectos por defecto en móviles (sin hover) */
+    .project-item .overlay {
+        opacity: 1;
+    }
+
+    .project-item .overlay span {
+        transform: translateY(0);
+    }
+}
+
+/* Service Cards en lista horizontal para teléfonos móviles */
+@media (max-width: 576px) {
+    .service-options {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+
+    .service-card .card-content {
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 1rem 1.5rem;
+        gap: 1.2rem;
+    }
+
+    .service-card .card-content .icon {
+        font-size: 2rem;
+        margin-bottom: 0;
+    }
+
+    .service-card .card-content .title {
+        font-size: 1.1rem;
     }
 }
 

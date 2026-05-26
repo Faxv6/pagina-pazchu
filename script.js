@@ -78,8 +78,16 @@ const dynamicFields = {
             <input type="text" name="ambientes_remodelar" placeholder="Ej: Cocina y 2 Baños" required>
         </div>
         <div class="input-group">
-            <label>Metros cuadrados (aprox)</label>
+            <label>Ubicación del proyecto</label>
+            <input type="text" name="ubicacion_proyecto" placeholder="Ej: Rosario, Santa Fe" required>
+        </div>
+        <div class="input-group">
+            <label>Metros cuadrados existentes</label>
             <input type="number" name="metros_cuadrados" placeholder="Ej: 45" required>
+        </div>
+        <div class="input-group full-width">
+            <label>Metros cuadrados de ampliación o cantidad de ambientes (si corresponde)</label>
+            <input type="text" name="ampliacion_o_ambientes" placeholder="Ej: 20m² de ampliación o agregar 1 dormitorio">
         </div>
     `,
     'obra-nueva': `
@@ -91,15 +99,35 @@ const dynamicFields = {
             <label>Metros cuadrados a construir</label>
             <input type="number" name="superficie_m2" placeholder="Ej: 150" required>
         </div>
+        <div class="input-group">
+            <label>Medidas del terreno</label>
+            <input type="text" name="medidas_terreno" placeholder="Ej: 10x30m" required>
+        </div>
+        <div class="input-group">
+            <label>Cantidad de pisos</label>
+            <input type="text" name="cantidad_pisos" placeholder="Ej: 1 planta, 2 plantas" required>
+        </div>
+        <div class="input-group full-width">
+            <label>Lista de ambientes</label>
+            <input type="text" name="lista_ambientes" placeholder="Ej: Cocina, living, 3 habitaciones, 2 baños" required>
+        </div>
     `,
     'interiorismo': `
+        <div class="input-group">
+            <label>Ubicación del proyecto</label>
+            <input type="text" name="ubicacion_proyecto" placeholder="Ej: Palermo, CABA" required>
+        </div>
         <div class="input-group">
             <label>Estilo buscado</label>
             <input type="text" name="estilo_interiorismo" placeholder="Ej: Minimalista cálido" required>
         </div>
         <div class="input-group">
-            <label>¿Cuántos ambientes?</label>
-            <input type="number" name="cantidad_ambientes" placeholder="Ej: 3" required>
+            <label>Metros cuadrados en total a intervenir (aprox)</label>
+            <input type="number" name="metros_a_intervenir" placeholder="Ej: 80" required>
+        </div>
+        <div class="input-group full-width">
+            <label>¿Qué ambientes de la casa te gustaría incluir?</label>
+            <input type="text" name="ambientes_a_incluir" placeholder="Ej: Cocina, Living comedor, Dormitorio principal" required>
         </div>
     `
 };

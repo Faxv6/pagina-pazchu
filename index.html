@@ -27,6 +27,10 @@
         <nav class="container">
             <a href="#hero" class="logo">pazsantino<span>.arq</span></a>
 
+            <button class="mobile-menu-toggle" aria-label="Abrir menú">
+                <i class="ph ph-list"></i>
+            </button>
+
             <ul class="nav-links">
                 <button class="mobile-menu-close" aria-label="Cerrar menú">
                     <i class="ph ph-x"></i>
@@ -92,15 +96,15 @@
                 <div class="about-collage reveal">
                     <div class="collage-col">
                         <div class="img-wrapper main-wrapper">
-                            <img src="assets/images/Paz/20251012_121259.webp?v=2" alt="Retrato de Paz Santino">
+                            <img src="assets/images/Paz/20251012_121259.webp?v=2" alt="Retrato de Paz Santino" loading="lazy">
                         </div>
                     </div>
                     <div class="collage-col collage-stack">
                         <div class="img-wrapper sub-wrapper">
-                            <img src="assets/images/Paz/IMG_2642.webp" alt="Retrato de Paz Santino">
+                            <img src="assets/images/Paz/IMG_2642.webp" alt="Retrato de Paz Santino" loading="lazy">
                         </div>
                         <div class="img-wrapper sub-wrapper">
-                            <img src="assets/images/Paz/IMG_20220427_141910.webp" alt="Retrato de Paz Santino">
+                            <img src="assets/images/Paz/IMG_20220427_141910.webp" alt="Retrato de Paz Santino" loading="lazy">
                         </div>
                     </div>
                 </div>
@@ -112,24 +116,24 @@
                 <h2 class="text-center reveal">Mis Proyectos Seleccionados</h2>
                 <div class="projects-grid">
                     <a href="casa-lagos.html" class="project-item reveal">
-                        <img src="assets/images/CasaLagos/01.webp" alt="Proyecto Casa Lagos">
+                        <img src="assets/images/CasaLagos/01.webp" alt="Proyecto Casa Lagos" loading="lazy">
                         <div class="overlay"><span>Casa Lagos</span></div>
                     </a>
                     <a href="proyecto-pitagoras.html" class="project-item reveal">
-                        <img src="assets/images/ProyPitagoras/01.webp" alt="Proyecto Pitágoras">
+                        <img src="assets/images/ProyPitagoras/01.webp" alt="Proyecto Pitágoras" loading="lazy">
                         <div class="overlay"><span>Proyecto Pitágoras</span></div>
                     </a>
                     <a href="reforma-viamonte.html" class="project-item reveal">
-                        <img src="assets/images/ProyViamonte/Enscape_2025-08-07-18-22-20.webp" alt="Proyecto Viamonte">
+                        <img src="assets/images/ProyViamonte/Enscape_2025-08-07-18-22-20.webp" alt="Proyecto Viamonte" loading="lazy">
                         <div class="overlay"><span>Reforma Viamonte</span></div>
                     </a>
                     <a href="mpl-araoz.html" class="project-item reveal">
-                        <img src="assets/images/MPLAraoz/05.webp" alt="Proyecto MPL Aráoz">
+                        <img src="assets/images/MPLAraoz/05.webp" alt="Proyecto MPL Aráoz" loading="lazy">
                         <div class="overlay"><span>MPL Aráoz</span></div>
                     </a>
                     <a href="proyecto-mono-ce.html" class="project-item reveal">
                         <img src="assets/images/ProyMonoambiente/Enscape_2026-02-23-12-00-46.webp"
-                            alt="Proyecto Mono Ce">
+                            alt="Proyecto Mono Ce" loading="lazy">
                         <div class="overlay"><span>Proyecto Mono Ce</span></div>
                     </a>
                 </div>
@@ -254,16 +258,24 @@
                                 <!-- Default: Reforma fields -->
                                 <div class="input-group">
                                     <label>Ambientes a remodelar</label>
-                                    <input type="text" name="ambientes_remodelar" placeholder="Ej: Cocina" required>
+                                    <input type="text" name="ambientes_remodelar" placeholder="Ej: Cocina y 2 Baños" required>
                                 </div>
                                 <div class="input-group">
-                                    <label>Metros cuadrados (aprox)</label>
+                                    <label>Ubicación del proyecto</label>
+                                    <input type="text" name="ubicacion_proyecto" placeholder="Ej: Rosario, Santa Fe" required>
+                                </div>
+                                <div class="input-group">
+                                    <label>Metros cuadrados existentes</label>
                                     <input type="number" name="metros_cuadrados" placeholder="Ej: 45" required>
+                                </div>
+                                <div class="input-group full-width">
+                                    <label>Metros cuadrados de ampliación o cantidad de ambientes (si corresponde)</label>
+                                    <input type="text" name="ampliacion_o_ambientes" placeholder="Ej: 20m² de ampliación o agregar 1 dormitorio">
                                 </div>
                             </div>
 
                             <div class="input-group full-width">
-                                <label for="userMessage">Acerca del proyecto (Opcional)</label>
+                                <label for="userMessage">Acerca del proyecto</label>
                                 <textarea id="userMessage" name="mensaje" rows="3"
                                     placeholder="Contame brevemente qué te gustaría lograr..."></textarea>
                             </div>
@@ -292,7 +304,7 @@
                                     rel="noopener noreferrer">
                                     <i class="ph ph-tiktok-logo"></i> TikTok
                                 </a>
-                                <a href="https://wa.me/5491112345678?text=Hola%20Paz!%20Ya%20te%20envi%C3%A9%20el%20formulario%20pero%20quer%C3%ADa%20contactarte%20por%20ac%C3%A1%20tambi%C3%A9n..."
+                                <a href="https://wa.me/5493416708682?text=Hola%20Paz!%20Ya%20te%20envi%C3%A9%20el%20formulario%20pero%20quer%C3%ADa%20contactarte%20por%20ac%C3%A1%20tambi%C3%A9n..."
                                     class="social-pill" target="_blank" rel="noopener noreferrer">
                                     <i class="ph ph-whatsapp-logo"></i> WhatsApp
                                 </a>
